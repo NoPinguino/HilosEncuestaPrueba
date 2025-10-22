@@ -5,7 +5,7 @@ class ResultadosEncuesta {
     private final HashMap<String, Integer> totalPorRespuesta = new HashMap<>();
     private final HashMap<String, Integer> totalPorZona = new HashMap<>();
 
-    // Suma uno a nÃºmero de respuestas para la zona y para la respuesta
+    // Suma uno a numero de respuestas para la zona y para la respuesta
     synchronized public void anotaRespuestas(String idZona, String respuesta) {
         Integer numResValor = this.totalPorRespuesta.get(respuesta);
         numResValor = numResValor == null ? 1 : numResValor + 1;
